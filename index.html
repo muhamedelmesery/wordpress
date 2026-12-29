@@ -137,21 +137,44 @@ a{text-decoration-thickness:1px!important;text-underline-offset:.1em}:where(.wp-
 <link rel="apple-touch-icon" href="/wp-content/uploads/2026/04/cropped-%D8%AE%D8%A8%D9%8A%D8%B1-%D8%B3%D9%8A%D9%88-1-180x180.webp">
 <meta name="msapplication-TileImage" content="/wp-content/uploads/2026/04/cropped-خبير-سيو-1-270x270.webp">
 <style id="hero-redesign">
+@font-face {
+  font-family: 'Cascadia Code';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 700;
+  src: url(wp-content/uploads/fonts/cascadia-code-arabic-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+D, U+20, U+A0, U+600-609, U+60B-60F, U+61B, U+61E-656, U+658, U+65A-65B, U+65F-6D5, U+6DD-6DE, U+6E2, U+6E8, U+6EE-6FF, U+750-77F, U+8A0-8AC, U+8AE-8B4, U+8B6-8B8, U+8BA, U+8BC-8BD, U+2010-2011, U+FBBC, U+FBC0, U+FC5B-FC5D, U+FC90, U+FCD9, U+FD3C-FD3F, U+FDF2;
+}
+@font-face {
+  font-family: 'Cascadia Code';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 700;
+  src: url(wp-content/uploads/fonts/cascadia-code-latin-ext-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+186, U+189, U+18E-192, U+194, U+196, U+19A-19B, U+19D, U+1A0-1A1, U+1A9, U+1AF-1B2, U+1B7, U+1CD-1CE, U+1DD, U+1E4-1E7, U+1EA-1EB, U+1F0, U+1FA-1FF, U+218-21B, U+21E-21F, U+232-233, U+237, U+23A-23B, U+23D-23E, U+245, U+251, U+254, U+256, U+259, U+25B, U+262-263, U+269-26C, U+272, U+283, U+28A-28C, U+292, U+294-295, U+29F, U+2A7, U+2B7-2B8, U+2BC, U+2C0, U+2C7, U+2C9, U+2D0, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1D00, U+1DBB, U+1DBF, U+1E24-1E25, U+1E30, U+1E32-1E37, U+1E3A-1E3B, U+1E48-1E49, U+1E50-1E53, U+1E5A-1E5B, U+1E62-1E63, U+1E6E, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A0-20A1, U+20A3-20A4, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF, U+2113, U+2C62, U+2C6D;
+}
+@font-face {
+  font-family: 'Cascadia Code';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 700;
+  src: url(wp-content/uploads/fonts/cascadia-code-latin-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+1FA-1FB, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD;
+}
 body{background:#f5f8f7;color:#1c2b2a}
 .wp-site-blocks{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
 .wp-site-blocks>*{margin-block:0}
 .mseo-header{width:100%;box-sizing:border-box;max-width:1200px;margin-inline:auto;padding:32px 24px}
 .mseo-header img{display:block;width:150px;height:auto}
-.mseo-hero{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;padding:32px 24px 112px;font-family:"Readex Pro",Vazirmatn,sans-serif}
+.mseo-hero{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;padding:32px 24px 112px;font-family:"Cascadia Code",monospace}
 .mseo-hero>*{margin:0}
 .mseo-hero h1{font-family:inherit;font-weight:600;font-size:clamp(2.25rem,6vw,4.5rem);line-height:1.35;letter-spacing:0;color:#1c2b2a;text-wrap:balance}
 .mseo-hero .mseo-sub{margin-top:8px;font-size:clamp(1.25rem,2.4vw,1.75rem);font-weight:300;color:#3d5654}
-.mseo-hero .mseo-text{margin-top:20px;max-width:34rem;font-family:Vazirmatn,sans-serif;font-size:1.0625rem;line-height:1.9;color:#526462;text-wrap:balance}
-.mseo-hero .mseo-cta{margin-top:36px;display:inline-flex;align-items:center;gap:12px;background:#1c2b2a;color:#fff;text-decoration:none;font-weight:600;font-size:1rem;padding:16px 30px;border-radius:999px;transition:background .2s}
+.mseo-hero .mseo-text{margin-top:20px;max-width:34rem;font-size:1.0625rem;line-height:1.9;color:#526462;text-wrap:balance}
+.mseo-hero .mseo-cta{font-family:inherit;margin-top:36px;display:inline-flex;align-items:center;gap:12px;background:#1c2b2a;color:#fff;text-decoration:none;font-weight:600;font-size:1rem;padding:16px 30px;border-radius:0;transition:background .2s}
 .mseo-cta:hover{background:#2f4745}
 .mseo-hero .mseo-cta:focus-visible{outline:3px solid #25d366;outline-offset:3px}
 .mseo-cta svg{width:24px;height:24px;fill:#25d366}
-.mseo-hero .mseo-soon{margin-top:56px;padding-top:24px;border-top:1px solid #c9d6d4;width:min(100%,22rem);font-size:1.25rem;font-weight:600;color:#1c2b2a}
 @media (max-width:600px){.mseo-header{padding:24px;display:flex;justify-content:center}.mseo-header img{width:128px}.mseo-hero{padding-bottom:64px}.mseo-hero .mseo-cta{width:100%;max-width:20rem;justify-content:center;box-sizing:border-box}}
 @media (prefers-reduced-motion:reduce){.mseo-cta{transition:none}}
 </style>
@@ -167,7 +190,6 @@ body{background:#f5f8f7;color:#1c2b2a}
 <p class="mseo-sub">أفضل خبير سيو</p>
 <p class="mseo-text">تواصل معنا لتعزيز ظهور متجرك أو موقعك على محركات البحث</p>
 <a class="mseo-cta" href="https://wa.me/201019844193"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M 12.011719 2 C 6.5057187 2 2.0234844 6.478375 2.0214844 11.984375 C 2.0204844 13.744375 2.4814687 15.462563 3.3554688 16.976562 L 2 22 L 7.2324219 20.763672 C 8.6914219 21.559672 10.333859 21.977516 12.005859 21.978516 L 12.009766 21.978516 C 17.514766 21.978516 21.995047 17.499141 21.998047 11.994141 C 22.000047 9.3251406 20.962172 6.8157344 19.076172 4.9277344 C 17.190172 3.0407344 14.683719 2.001 12.011719 2 z M 12.009766 4 C 14.145766 4.001 16.153109 4.8337969 17.662109 6.3417969 C 19.171109 7.8517969 20.000047 9.8581875 19.998047 11.992188 C 19.996047 16.396187 16.413812 19.978516 12.007812 19.978516 C 10.674812 19.977516 9.3544062 19.642812 8.1914062 19.007812 L 7.5175781 18.640625 L 6.7734375 18.816406 L 4.8046875 19.28125 L 5.2851562 17.496094 L 5.5019531 16.695312 L 5.0878906 15.976562 C 4.3898906 14.768562 4.0204844 13.387375 4.0214844 11.984375 C 4.0234844 7.582375 7.6067656 4 12.009766 4 z M 8.4765625 7.375 C 8.3095625 7.375 8.0395469 7.4375 7.8105469 7.6875 C 7.5815469 7.9365 6.9355469 8.5395781 6.9355469 9.7675781 C 6.9355469 10.995578 7.8300781 12.182609 7.9550781 12.349609 C 8.0790781 12.515609 9.68175 15.115234 12.21875 16.115234 C 14.32675 16.946234 14.754891 16.782234 15.212891 16.740234 C 15.670891 16.699234 16.690438 16.137687 16.898438 15.554688 C 17.106437 14.971687 17.106922 14.470187 17.044922 14.367188 C 16.982922 14.263188 16.816406 14.201172 16.566406 14.076172 C 16.317406 13.951172 15.090328 13.348625 14.861328 13.265625 C 14.632328 13.182625 14.464828 13.140625 14.298828 13.390625 C 14.132828 13.640625 13.655766 14.201187 13.509766 14.367188 C 13.363766 14.534188 13.21875 14.556641 12.96875 14.431641 C 12.71875 14.305641 11.914938 14.041406 10.960938 13.191406 C 10.218937 12.530406 9.7182656 11.714844 9.5722656 11.464844 C 9.4272656 11.215844 9.5585938 11.079078 9.6835938 10.955078 C 9.7955938 10.843078 9.9316406 10.663578 10.056641 10.517578 C 10.180641 10.371578 10.223641 10.267562 10.306641 10.101562 C 10.389641 9.9355625 10.347156 9.7890625 10.285156 9.6640625 C 10.223156 9.5390625 9.737625 8.3065 9.515625 7.8125 C 9.328625 7.3975 9.131125 7.3878594 8.953125 7.3808594 C 8.808125 7.3748594 8.6425625 7.375 8.4765625 7.375 z"></path></svg>تواصل معنا عبر واتساب</a>
-<p class="mseo-soon">العمل جاري على تصميم الموقع</p>
 </main>
 </div>
 <script type="speculationrules">
